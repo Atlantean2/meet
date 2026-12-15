@@ -1,7 +1,7 @@
 {
  "title": "Michael Hentschel, TechVest Ventures: Availability",
  "timezone": "America/New_York",
- "generated": "2026-12-15T06:59:30.731433-05:00",
+ "generated": "2026-12-15T16:04:57.029987-05:00",
  "window": "10:00 AM to 2:00 AM ET (last slot starts 1:30 AM), any day",
  "slot_minutes": 30,
  "statuses": {
@@ -23,7 +23,7 @@
      "start": "2026-12-15T10:00:00-05:00",
      "end": "2026-12-15T10:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-15T10:30:00-05:00",
@@ -293,13 +293,13 @@
      "start": "2026-12-16T16:00:00-05:00",
      "end": "2026-12-16T16:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-16T16:30:00-05:00",
      "end": "2026-12-16T17:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-16T17:00:00-05:00",
@@ -509,7 +509,7 @@
      "start": "2026-12-17T17:30:00-05:00",
      "end": "2026-12-17T18:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-17T18:00:00-05:00",
