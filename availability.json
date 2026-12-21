@@ -1,7 +1,7 @@
 {
  "title": "Michael Hentschel, TechVest Ventures: Availability",
  "timezone": "America/New_York",
- "generated": "2026-12-21T07:05:30.642574-05:00",
+ "generated": "2026-12-21T16:00:29.419499-05:00",
  "window": "10:00 AM to 2:00 AM ET (last slot starts 1:30 AM), any day",
  "slot_minutes": 30,
  "statuses": {
@@ -11,8 +11,8 @@
  "note": "Intelligent texts welcome (number on the web page).",
  "booking": "How to book: email techvest@att.net with two or three Requestable times (ET) and the topic. The Zoom link is sent on confirmation.",
  "counts": {
-  "open": 326,
-  "n/a": 122
+  "open": 318,
+  "n/a": 130
  },
  "days": [
   {
@@ -41,7 +41,7 @@
      "start": "2026-12-21T11:30:00-05:00",
      "end": "2026-12-21T12:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-21T12:00:00-05:00",
@@ -53,25 +53,25 @@
      "start": "2026-12-21T12:30:00-05:00",
      "end": "2026-12-21T13:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-21T13:00:00-05:00",
      "end": "2026-12-21T13:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-21T13:30:00-05:00",
      "end": "2026-12-21T14:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-21T14:00:00-05:00",
      "end": "2026-12-21T14:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-21T14:30:00-05:00",
@@ -131,31 +131,31 @@
      "start": "2026-12-21T19:00:00-05:00",
      "end": "2026-12-21T19:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-21T19:30:00-05:00",
      "end": "2026-12-21T20:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-21T20:00:00-05:00",
      "end": "2026-12-21T20:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-21T20:30:00-05:00",
      "end": "2026-12-21T21:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-21T21:00:00-05:00",
      "end": "2026-12-21T21:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-21T21:30:00-05:00",
@@ -257,7 +257,7 @@
      "start": "2026-12-22T13:00:00-05:00",
      "end": "2026-12-22T13:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-22T13:30:00-05:00",
@@ -419,13 +419,13 @@
      "start": "2026-12-23T10:00:00-05:00",
      "end": "2026-12-23T10:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T10:30:00-05:00",
      "end": "2026-12-23T11:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T11:00:00-05:00",
@@ -443,55 +443,55 @@
      "start": "2026-12-23T12:00:00-05:00",
      "end": "2026-12-23T12:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T12:30:00-05:00",
      "end": "2026-12-23T13:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T13:00:00-05:00",
      "end": "2026-12-23T13:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T13:30:00-05:00",
      "end": "2026-12-23T14:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T14:00:00-05:00",
      "end": "2026-12-23T14:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T14:30:00-05:00",
      "end": "2026-12-23T15:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T15:00:00-05:00",
      "end": "2026-12-23T15:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T15:30:00-05:00",
      "end": "2026-12-23T16:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T16:00:00-05:00",
      "end": "2026-12-23T16:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T16:30:00-05:00",
@@ -521,7 +521,7 @@
      "start": "2026-12-23T18:30:00-05:00",
      "end": "2026-12-23T19:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-23T19:00:00-05:00",
@@ -1301,25 +1301,25 @@
      "start": "2026-12-27T17:30:00-05:00",
      "end": "2026-12-27T18:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-27T18:00:00-05:00",
      "end": "2026-12-27T18:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-27T18:30:00-05:00",
      "end": "2026-12-27T19:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-27T19:00:00-05:00",
      "end": "2026-12-27T19:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-27T19:30:00-05:00",
@@ -1439,25 +1439,25 @@
      "start": "2026-12-28T12:30:00-05:00",
      "end": "2026-12-28T13:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-28T13:00:00-05:00",
      "end": "2026-12-28T13:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-28T13:30:00-05:00",
      "end": "2026-12-28T14:00:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-28T14:00:00-05:00",
      "end": "2026-12-28T14:30:00-05:00",
      "zone": "EST",
-     "status": "open"
+     "status": "n/a"
     },
     {
      "start": "2026-12-28T14:30:00-05:00",
@@ -1517,31 +1517,31 @@
      "start": "2026-12-28T19:00:00-05:00",
      "end": "2026-12-28T19:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-28T19:30:00-05:00",
      "end": "2026-12-28T20:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-28T20:00:00-05:00",
      "end": "2026-12-28T20:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-28T20:30:00-05:00",
      "end": "2026-12-28T21:00:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-28T21:00:00-05:00",
      "end": "2026-12-28T21:30:00-05:00",
      "zone": "EST",
-     "status": "n/a"
+     "status": "open"
     },
     {
      "start": "2026-12-28T21:30:00-05:00",
